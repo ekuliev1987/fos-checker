@@ -1,0 +1,7 @@
+group,id,assignment,source,expected_status
+group-a,A001,PR-01,input/group-a/A001/practice-01.md,OK
+group-a,A002,PR-01,input/group-a/A002/practice-01.md,OK
+group-a,A003,PR-01,input/group-a/A003/practice-01.md,НУЖНА ДОРАБОТКА
+group-b,B001,PR-01,input/group-b/B001/practice-01.md,OK
+group-b,B002,PR-01,input/group-b/B002/practice-01.md,НУЖНА ДОРАБОТКА
+group-b,B003,PR-02,input/group-b/B003/practice-02.md,НЕ ПРОВЕРЕНО

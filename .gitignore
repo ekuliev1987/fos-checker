@@ -1,0 +1,16 @@
+# Never publish local student submissions or production reports.
+input/**
+!input/**/
+!input/group-a/A001/practice-01.md
+!input/group-a/A002/practice-01.md
+!input/group-a/A003/practice-01.md
+!input/group-b/B001/practice-01.md
+!input/group-b/B002/practice-01.md
+!input/group-b/B003/practice-02.md
+reports/**
+!reports/.gitkeep
+.env
+.env.*
+*.key
+.DS_Store
+__pycache__/
